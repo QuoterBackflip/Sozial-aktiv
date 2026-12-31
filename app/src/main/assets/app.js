@@ -63,10 +63,10 @@ function melder() { if (G && G.neues) G.neues(JSON.stringify({ an: lies('melden'
 /* ---------- Karte ---------- */
 let karte, gruppe, flaeche, ich;
 function karteBauen() {
-  karte = L.map('karte', { zoomControl: false, maxBounds: [[46, 4], [56, 17]], minZoom: 6, maxZoom: 19 }).setView([51.2, 10.2], 6); karte.attributionControl.setPrefix(false);
+  karte = L.map('karte', { zoomControl: false, maxBounds: [[46, 4], [56, 17]], minZoom: 6, maxZoom: 19, zoomSnap: .5 }).setView([51.2, 10.2], 6); karte.attributionControl.setPrefix(false);
   const k = L.tileLayer(D.kartenserver || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap | Grenzen © GeoBasis-DE / BKG' }).addTo(karte);
   let ok = 0, weg = 0; k.on('tileload', () => { ok++; $('ohne').hidden = true; }); k.on('tileerror', () => { if (++weg > 3 && !ok) { $('ohne').textContent = t('Die Karte lädt ohne Internet nicht.'); $('ohne').hidden = false; } });
-  gruppe = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: z => z < 12 ? 52 : z < 14 ? 40 : z < 16 ? 30 : 22, /* je näher, desto weniger wird gebündelt */ spiderfyDistanceMultiplier: 2.2, iconCreateFunction: c => L.divIcon({ className: 'haufen', html: `<b>${c.getChildCount()}</b>`, iconSize: [46, 46] }) }).addTo(karte);
+  gruppe = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: z => z < 11 ? 52 : z < 14 ? 36 : z < 16 ? 30 : 22, /* je näher, desto weniger wird gebündelt */ spiderfyDistanceMultiplier: 2.2, iconCreateFunction: c => L.divIcon({ className: 'haufen', html: `<b>${c.getChildCount()}</b>`, iconSize: [46, 46] }) }).addTo(karte);
 }
 function nadeln() {
   gruppe.clearLayers();
@@ -75,7 +75,10 @@ function nadeln() {
 function gebiet(hin) {
   if (flaeche) flaeche.remove(); const l = meine.map(p => GRENZEN[p]).filter(Boolean);
   flaeche = L.geoJSON(l.map(g => ({ type: 'Feature', properties: { genau: g.genau }, geometry: g.geo })), { interactive: false, style: f => ({ color: '#d0142c', weight: 3, fillColor: '#d0142c', fillOpacity: .06, dashArray: f.properties.genau ? null : '7 9' }) }).addTo(karte);
-  if (hin && l.length) karte.fitBounds(hin === true ? flaeche.getBounds() : L.geoJSON(GRENZEN[hin].geo).getBounds(), { paddingTopLeft: [16, 92], paddingBottomRight: [16, 24] });
+  // Beim Öffnen auf die Angebote in der Stadt zoomen, nicht auf das ganze Gebiet. Einzelne Ausreißer zählen nicht mit.
+  const nah = hin === true ? alle().map(o => [stelle(o), passVon(o.pass)]).filter(([s, p]) => s && km(s, p) < 9).map(([s]) => [s.lat, s.lon]) : [];
+  if (nah.length > 2) karte.fitBounds(nah, { paddingTopLeft: [24, 92], paddingBottomRight: [24, 16], maxZoom: 15 });
+  else if (hin && l.length) karte.fitBounds(hin === true ? flaeche.getBounds() : L.geoJSON(GRENZEN[hin].geo).getBounds(), { paddingTopLeft: [16, 92], paddingBottomRight: [16, 24] });
 }
 window.standort = (lat, lon) => { if (lat === undefined) return meldung(t('Dein Standort ist gerade nicht verfügbar.')); ort = { lat, lon }; if (ich) ich.remove(); ich = L.marker([lat, lon], { icon: L.divIcon({ className: '', html: '<div class="ichbin"></div>', iconSize: [20, 20] }), interactive: false, keyboard: false }).addTo(karte); karte.setView([lat, lon], 14); liste(); };
 function wo() { if (G && G.standort) return G.standort(); if (!navigator.geolocation) return standort(); navigator.geolocation.getCurrentPosition(p => standort(p.coords.latitude, p.coords.longitude), () => standort(), { timeout: 12000, maximumAge: 60000 }); }
