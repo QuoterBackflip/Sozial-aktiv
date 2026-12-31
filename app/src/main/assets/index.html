@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com">
+<title>Sozial aktiv</title>
+<meta name="description" content="Karte mit allem, was du mit deinem Sozialpass günstiger bekommst."><meta name="theme-color" content="#d0142c">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="bilder/icon-192.png"><link rel="apple-touch-icon" href="bilder/icon-192.png">
+<link rel="stylesheet" href="karte/leaflet.css"><link rel="stylesheet" href="karte/MarkerCluster.css"><link rel="stylesheet" href="stil.css"></head>
+<body>
+<main>
+<section id="s-karte" class="seite"><div id="karte"></div>
+  <div id="kopf"><button id="gebiet" type="button"></button></div>
+  <button id="wo" class="rund" type="button"></button>
+  <div id="ohne" role="status" hidden></div></section>
+<section id="s-liste" class="seite rollt" hidden><h1></h1><input id="suche" type="search" autocomplete="off"><div id="liste"></div></section>
+<section id="s-paesse" class="seite rollt" hidden></section>
+<section id="s-mehr" class="seite rollt" hidden></section>
+</main>
+<nav id="nav"></nav>
+<div id="blatt" hidden><div class="vorhang"></div><div class="inhalt" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<div id="start" hidden></div>
+<div id="meldung" role="status" aria-live="polite" hidden></div>
+<script src="karte/leaflet.js"></script><script src="karte/leaflet.markercluster.js"></script>
+<script src="einstellungen.js"></script><script src="sprache.js"></script><script src="konto.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+bau/
+build/
+.gradle/
+local.properties
+app/src/main/assets/daten/
+*.release.keystore

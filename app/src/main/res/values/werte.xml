@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><resources><string name="app_name">Sozial aktiv</string><color name="rot">#d0142c</color><style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/rot</item><item name="android:colorPrimary">@color/rot</item><item name="android:colorAccent">@color/rot</item></style></resources>

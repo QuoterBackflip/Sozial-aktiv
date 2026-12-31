@@ -1,0 +1,21 @@
+name: Adressen bestimmen
+on:
+  push: { branches: [main], paths: [daten/angebote.json, werkzeuge/sammeln.mjs] }
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sammeln
+jobs:
+  orte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node werkzeuge/sammeln.mjs --test
+      - run: node werkzeuge/sammeln.mjs --orte
+      - run: |
+          cat daten/bericht.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "Sammler"; git config user.email "sammler@users.noreply.github.com"
+          git add daten; git diff --cached --quiet || { git commit -m "Genaue Stellen eingetragen"; git push; }

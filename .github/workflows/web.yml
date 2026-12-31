@@ -1,0 +1,21 @@
+name: Web-App veröffentlichen
+on:
+  push: { branches: [main] }
+  workflow_run: { workflows: [Adressen bestimmen, Angebote sammeln], types: [completed] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: web
+jobs:
+  web:
+    # Läuft erst, wenn das Repo öffentlich ist und GitHub Pages eingeschaltet wurde
+    if: ${{ !github.event.repository.private && github.event.repository.has_pages }}
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: mkdir -p seite/daten && cp -r app/src/main/assets/. seite/ && cp daten/angebote.json daten/grenzen.json daten/plz.json seite/daten/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: seite }
+      - id: pages
+        uses: actions/deploy-pages@v4
