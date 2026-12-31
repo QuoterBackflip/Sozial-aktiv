@@ -1,6 +1,6 @@
 {
  "version": 1,
- "erzeugt": "2026-12-31T22:00:00Z",
+ "erzeugt": "2026-12-31T22:39:10.108Z",
  "kartenserver": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
  "paesse": [
   {
@@ -312,9 +312,9 @@
    "quelle": "https://www.zoo-hannover.de/sozialkonditionen",
    "stand": "2026-12",
    "adresse": "Adenauerallee 1, 30175 Hannover",
-   "lat": 52.3667,
-   "lon": 9.7167,
-   "genau": false,
+   "lat": 52.38191,
+   "lon": 9.768554,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -327,9 +327,9 @@
    "quelle": "https://herrenhaeuser-gaerten.hannover.de/Besuch-planen/Eintrittspreise",
    "stand": "2026-12",
    "adresse": "Herrenhäuser Straße 4, 30419 Hannover",
-   "lat": 52.414,
-   "lon": 9.6603,
-   "genau": false,
+   "lat": 52.391884,
+   "lon": 9.700095,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -342,9 +342,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Limburgstraße 1, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.373793,
+   "lon": 9.735367,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -357,9 +357,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Deisterstraße 77, 30449 Hannover",
-   "lat": 52.3685,
-   "lon": 9.7082,
-   "genau": false,
+   "lat": 52.362502,
+   "lon": 9.716352,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -372,9 +372,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Tresckowstraße 18b, 30457 Hannover",
-   "lat": 52.3288,
-   "lon": 9.7001,
-   "genau": false,
+   "lat": 52.34037,
+   "lon": 9.6938,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -387,9 +387,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Vahrenwalder Straße 207, 30165 Hannover",
-   "lat": 52.4008,
-   "lon": 9.7217,
-   "genau": false,
+   "lat": 52.406202,
+   "lon": 9.733137,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -402,9 +402,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Meelbaumstraße 14, 30165 Hannover",
-   "lat": 52.4008,
-   "lon": 9.7217,
-   "genau": false,
+   "lat": 52.407004,
+   "lon": 9.703613,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -417,9 +417,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Stünkelstraße 12, 30419 Hannover",
-   "lat": 52.414,
-   "lon": 9.6603,
-   "genau": false,
+   "lat": 52.413972,
+   "lon": 9.671477,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -432,9 +432,9 @@
    "quelle": "https://www.hannover.de/content/download/221978/file/Shopping%20und%20Service.pdf",
    "stand": "2026-12",
    "adresse": "Vahrenwalder Straße 140, 30165 Hannover",
-   "lat": 52.4008,
-   "lon": 9.7217,
-   "genau": false,
+   "lat": 52.398441,
+   "lon": 9.736977,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -447,9 +447,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Welfengarten 1, 30167 Hannover",
-   "lat": 52.3914,
-   "lon": 9.7083,
-   "genau": false,
+   "lat": 52.383398,
+   "lon": 9.718939,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -462,9 +462,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Kurt-Schwitters-Platz 1, 30169 Hannover",
-   "lat": 52.3633,
-   "lon": 9.748,
-   "genau": false,
+   "lat": 52.362627,
+   "lon": 9.740301,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -477,9 +477,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Trammplatz 3, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.3681,
+   "lon": 9.736276,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -492,9 +492,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Willy-Brandt-Allee 5, 30169 Hannover",
-   "lat": 52.3633,
-   "lon": 9.748,
-   "genau": false,
+   "lat": 52.365468,
+   "lon": 9.740169,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -507,9 +507,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Georgengarten 1, 30167 Hannover",
-   "lat": 52.3914,
-   "lon": 9.7083,
-   "genau": false,
+   "lat": 52.38424,
+   "lon": 9.707749,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -522,9 +522,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Sophienstraße 2, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.372902,
+   "lon": 9.742972,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -537,9 +537,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Goseriede 11, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.377432,
+   "lon": 9.731604,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -552,9 +552,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Opernplatz 1, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.373366,
+   "lon": 9.740903,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -567,9 +567,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Prinzenstraße 9, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.373457,
+   "lon": 9.743921,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -582,9 +582,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Sophienstraße 2, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.372902,
+   "lon": 9.742972,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -597,9 +597,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Lister Meile 4, 30161 Hannover",
-   "lat": 52.3874,
-   "lon": 9.7465,
-   "genau": false,
+   "lat": 52.380312,
+   "lon": 9.745274,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -612,9 +612,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Zur Bettfedernfabrik 3, 30451 Hannover",
-   "lat": 52.3751,
-   "lon": 9.7094,
-   "genau": false,
+   "lat": 52.376347,
+   "lon": 9.711028,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -627,9 +627,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Brehmstraße 10, 30173 Hannover",
-   "lat": 52.3586,
-   "lon": 9.7558,
-   "genau": false,
+   "lat": 52.367455,
+   "lon": 9.764519,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -642,9 +642,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Hildesheimer Straße 39a, 30169 Hannover",
-   "lat": 52.3633,
-   "lon": 9.748,
-   "genau": false,
+   "lat": 52.36427,
+   "lon": 9.748132,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -657,9 +657,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Hildesheimer Straße 12, 30169 Hannover",
-   "lat": 52.3633,
-   "lon": 9.748,
-   "genau": false,
+   "lat": 52.366858,
+   "lon": 9.744798,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -672,9 +672,9 @@
    "quelle": "https://www.hannover.de/content/download/221974/file/240410_Kunst,%20Kultur%20und%20Bildung.pdf",
    "stand": "2024-04",
    "adresse": "Burgstraße 14, 30159 Hannover",
-   "lat": 52.3736,
-   "lon": 9.7371,
-   "genau": false,
+   "lat": 52.372732,
+   "lon": 9.731129,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -687,9 +687,9 @@
    "quelle": "https://www.hannover.de/content/download/221976/file/Freizeit%20und%20Sport.pdf",
    "stand": "2026-11",
    "adresse": "Am Pferdeturm 7, 30625 Hannover",
-   "lat": 52.3795,
-   "lon": 9.8075,
-   "genau": false,
+   "lat": 52.371885,
+   "lon": 9.780548,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -713,9 +713,9 @@
    "quelle": "https://www.hannover.de/content/download/221976/file/Freizeit%20und%20Sport.pdf",
    "stand": "2026-11",
    "adresse": "Herrenhäuser Straße 4a, 30419 Hannover",
-   "lat": 52.414,
-   "lon": 9.6603,
-   "genau": false,
+   "lat": 52.392647,
+   "lon": 9.699,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -728,9 +728,9 @@
    "quelle": "https://www.hannover.de/content/download/221976/file/Freizeit%20und%20Sport.pdf",
    "stand": "2026-11",
    "adresse": "Wörthstraße 38, 30161 Hannover",
-   "lat": 52.3874,
-   "lon": 9.7465,
-   "genau": false,
+   "lat": 52.386755,
+   "lon": 9.734847,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -776,9 +776,9 @@
    "quelle": "https://www.hannover.de/content/download/221979/file/Angebote%20fuer%20Kinder%20und%20Jugendliche.pdf",
    "stand": "2026-11",
    "adresse": "Badenstedter Straße 48, 30453 Hannover",
-   "lat": 52.3665,
-   "lon": 9.6815,
-   "genau": false,
+   "lat": 52.363581,
+   "lon": 9.69972,
+   "genau": true,
    "pass": "hannover"
   },
   {
@@ -802,9 +802,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Museumsinsel 1, 80538 München",
-   "lat": 48.1401,
-   "lon": 11.5885,
-   "genau": false,
+   "lat": 48.130041,
+   "lon": 11.582909,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -817,9 +817,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Prinzregentenstraße 1, 80538 München",
-   "lat": 48.1401,
-   "lon": 11.5885,
-   "genau": false,
+   "lat": 48.144441,
+   "lon": 11.585284,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -832,9 +832,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "St.-Jakobs-Platz 16, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.134326,
+   "lon": 11.572304,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -847,9 +847,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Luisenstraße 33, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.14694,
+   "lon": 11.563503,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -862,9 +862,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Prinzregentenstraße 60, 81675 München",
-   "lat": 48.1352,
-   "lon": 11.6039,
-   "genau": false,
+   "lat": 48.140487,
+   "lon": 11.599661,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -877,10 +877,11 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Max-Mannheimer-Platz 1, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
+   "lat": 48.145425,
+   "lon": 11.567437,
    "genau": false,
-   "pass": "muenchen"
+   "pass": "muenchen",
+   "versuche": 3
   },
   {
    "id": "muenchen-3efd61f8",
@@ -892,9 +893,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Theatinerstraße 8, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.139966,
+   "lon": 11.575879,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -907,9 +908,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Barer Straße 27, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.148284,
+   "lon": 11.56998,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -922,9 +923,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Barer Straße 40, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.14716,
+   "lon": 11.572227,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -937,9 +938,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Theresienstraße 35a, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.148118,
+   "lon": 11.574091,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -952,9 +953,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Prinzregentenstraße 9, 80538 München",
-   "lat": 48.1401,
-   "lon": 11.5885,
-   "genau": false,
+   "lat": 48.14251,
+   "lon": 11.593435,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -967,9 +968,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Prinzregentenstraße 3, 80538 München",
-   "lat": 48.1401,
-   "lon": 11.5885,
-   "genau": false,
+   "lat": 48.143123,
+   "lon": 11.591801,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -982,9 +983,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Richard-Wagner-Straße 10, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.147544,
+   "lon": 11.563581,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -997,9 +998,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Königsplatz 3, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.146574,
+   "lon": 11.566201,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1012,9 +1013,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Königsplatz 1, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.14523,
+   "lon": 11.564923,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1027,9 +1028,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Theresienstraße 41, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.148113,
+   "lon": 11.572363,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1042,9 +1043,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Maximilianstraße 42, 80538 München",
-   "lat": 48.1401,
-   "lon": 11.5885,
-   "genau": false,
+   "lat": 48.137525,
+   "lon": 11.585778,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1057,9 +1058,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Katharina-von-Bora-Straße 10, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.144686,
+   "lon": 11.566731,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1072,9 +1073,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Gabelsbergerstraße 35, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.146988,
+   "lon": 11.568282,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1087,9 +1088,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Sterneckerstraße 2, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.135246,
+   "lon": 11.580247,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1102,9 +1103,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Arnulfstraße 3, 80335 München",
-   "lat": 48.1427,
-   "lon": 11.5552,
-   "genau": false,
+   "lat": 48.141303,
+   "lon": 11.558354,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1117,9 +1118,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Römerstraße 21, 80801 München",
-   "lat": 48.15,
-   "lon": 11.5833,
-   "genau": false,
+   "lat": 48.160469,
+   "lon": 11.577287,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1132,9 +1133,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Max-Joseph-Platz 2, 80539 München",
-   "lat": 48.15,
-   "lon": 11.5833,
-   "genau": false,
+   "lat": 48.139616,
+   "lon": 11.579513,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1147,9 +1148,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Max-Joseph-Platz 1, 80539 München",
-   "lat": 48.15,
-   "lon": 11.5833,
-   "genau": false,
+   "lat": 48.140113,
+   "lon": 11.579433,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1162,9 +1163,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Schwanthalerstraße 13, 80336 München",
-   "lat": 48.1345,
-   "lon": 11.559,
-   "genau": false,
+   "lat": 48.136898,
+   "lon": 11.562043,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1177,9 +1178,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Gärtnerplatz 3, 80469 München",
-   "lat": 48.1299,
-   "lon": 11.5732,
-   "genau": false,
+   "lat": 48.131082,
+   "lon": 11.575506,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1192,9 +1193,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Falkenturmstraße 8, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.138659,
+   "lon": 11.579834,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1207,9 +1208,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Maximilianstraße 26, 80539 München",
-   "lat": 48.15,
-   "lon": 11.5833,
-   "genau": false,
+   "lat": 48.138404,
+   "lon": 11.58247,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1222,9 +1223,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Blumenstraße 32, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.13203,
+   "lon": 11.570198,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1237,9 +1238,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Dachauer Straße 46, 80335 München",
-   "lat": 48.1427,
-   "lon": 11.5552,
-   "genau": false,
+   "lat": 48.146143,
+   "lon": 11.559445,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1252,9 +1253,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Tumblingerstraße 29, 80337 München",
-   "lat": 48.1224,
-   "lon": 11.5449,
-   "genau": false,
+   "lat": 48.123663,
+   "lon": 11.555899,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1267,9 +1268,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Franz-Joseph-Straße 47, 80801 München",
-   "lat": 48.15,
-   "lon": 11.5833,
-   "genau": false,
+   "lat": 48.157479,
+   "lon": 11.5753,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1282,9 +1283,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "August-Exter-Straße 1, 81245 München",
-   "lat": 48.1616,
-   "lon": 11.4141,
-   "genau": false,
+   "lat": 48.151039,
+   "lon": 11.46128,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1297,9 +1298,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Einsteinstraße 42, 81675 München",
-   "lat": 48.1352,
-   "lon": 11.6039,
-   "genau": false,
+   "lat": 48.135403,
+   "lon": 11.600884,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1312,9 +1313,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Hans-Sachs-Straße 7, 80469 München",
-   "lat": 48.1299,
-   "lon": 11.5732,
-   "genau": false,
+   "lat": 48.129838,
+   "lon": 11.570166,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1327,9 +1328,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Schleißheimer Straße 127, 80797 München",
-   "lat": 48.1611,
-   "lon": 11.5586,
-   "genau": false,
+   "lat": 48.162474,
+   "lon": 11.563548,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1342,9 +1343,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Landshuter Allee 33, 80637 München",
-   "lat": 48.1725,
-   "lon": 11.5284,
-   "genau": false,
+   "lat": 48.149736,
+   "lon": 11.536385,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1357,9 +1358,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Rosenheimer Straße 46, 81669 München",
-   "lat": 48.1226,
-   "lon": 11.6035,
-   "genau": false,
+   "lat": 48.128762,
+   "lon": 11.592891,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1372,9 +1373,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Theatinerstraße 32, 80333 München",
-   "lat": 48.1452,
-   "lon": 11.5668,
-   "genau": false,
+   "lat": 48.140932,
+   "lon": 11.577015,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1387,9 +1388,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Tierparkstraße 30, 81543 München",
-   "lat": 48.1203,
-   "lon": 11.5733,
-   "genau": false,
+   "lat": 48.096281,
+   "lon": 11.554197,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1402,9 +1403,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Menzinger Straße 65, 80638 München",
-   "lat": 48.1595,
-   "lon": 11.4932,
-   "genau": false,
+   "lat": 48.163649,
+   "lon": 11.502338,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1417,10 +1418,11 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Werner-Heisenberg-Allee 25, 80939 München",
-   "lat": 48.2054,
-   "lon": 11.6238,
+   "lat": 48.214213,
+   "lon": 11.624347,
    "genau": false,
-   "pass": "muenchen"
+   "pass": "muenchen",
+   "versuche": 3
   },
   {
    "id": "muenchen-a715dc8a",
@@ -1432,9 +1434,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Marienplatz 8, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.137788,
+   "lon": 11.575355,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1447,9 +1449,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Frauenplatz 1, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.138582,
+   "lon": 11.573592,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1462,9 +1464,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Rindermarkt 1, 80331 München",
-   "lat": 48.1345,
-   "lon": 11.571,
-   "genau": false,
+   "lat": 48.136308,
+   "lon": 11.575324,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1477,9 +1479,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Atelierstraße 11, 81671 München",
-   "lat": 48.1223,
-   "lon": 11.6205,
-   "genau": false,
+   "lat": 48.124895,
+   "lon": 11.60671,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1492,9 +1494,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Rosenheimer Straße 145h, 81671 München",
-   "lat": 48.1223,
-   "lon": 11.6205,
-   "genau": false,
+   "lat": 48.121952,
+   "lon": 11.606993,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1507,9 +1509,9 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Prinzregentenstraße 80, 81675 München",
-   "lat": 48.1352,
-   "lon": 11.6039,
-   "genau": false,
+   "lat": 48.138971,
+   "lon": 11.603338,
+   "genau": true,
    "pass": "muenchen"
   },
   {
@@ -1599,9 +1601,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Minoritenstraße 13, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.939021,
+   "lon": 6.954266,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1614,9 +1616,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "An der Rechtschule 7, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.939762,
+   "lon": 6.954534,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1629,9 +1631,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Universitätsstraße 100, 50674 Köln",
-   "lat": 50.9326,
-   "lon": 6.9342,
-   "genau": false,
+   "lat": 50.935203,
+   "lon": 6.925869,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1644,9 +1646,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Heinrich-Böll-Platz 1, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.940907,
+   "lon": 6.960569,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1659,9 +1661,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Cäcilienstraße 29, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.934791,
+   "lon": 6.951663,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1674,9 +1676,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Cäcilienstraße 29, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.934791,
+   "lon": 6.951663,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1689,9 +1691,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Cäcilienstraße 46, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.935702,
+   "lon": 6.950337,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1704,9 +1706,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Obenmarspforten 40, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.93741,
+   "lon": 6.958443,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1719,9 +1721,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Appellhofplatz 23, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.94061,
+   "lon": 6.950246,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1734,9 +1736,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Im Zollhafen 1, 50678 Köln",
-   "lat": 50.9233,
-   "lon": 6.9635,
-   "genau": false,
+   "lat": 50.93118,
+   "lon": 6.96465,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1749,9 +1751,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Kolumbastraße 4, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.938586,
+   "lon": 6.953989,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1764,9 +1766,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02171/index.html",
    "stand": "2026-10",
    "adresse": "Am Schokoladenmuseum 1a, 50678 Köln",
-   "lat": 50.9233,
-   "lon": 6.9635,
-   "genau": false,
+   "lat": 50.931983,
+   "lon": 6.964436,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1779,9 +1781,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Cäcilienstraße 35, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.934907,
+   "lon": 6.949936,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1794,9 +1796,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Vogelsanger Straße 28, 50823 Köln",
-   "lat": 50.9511,
-   "lon": 6.9264,
-   "genau": false,
+   "lat": 50.94441,
+   "lon": 6.924131,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1809,9 +1811,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Vondelstraße 4, 50677 Köln",
-   "lat": 50.9214,
-   "lon": 6.9507,
-   "genau": false,
+   "lat": 50.920684,
+   "lon": 6.955623,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1824,9 +1826,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Eisenmarkt 2, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.936974,
+   "lon": 6.961875,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1839,9 +1841,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Bischofsgartenstraße 1, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.940616,
+   "lon": 6.960824,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1854,9 +1856,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02174/index.html",
    "stand": "2026-10",
    "adresse": "Aachener Straße 24, 50674 Köln",
-   "lat": 50.9326,
-   "lon": 6.9342,
-   "genau": false,
+   "lat": 50.936645,
+   "lon": 6.936445,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1913,9 +1915,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Riehler Straße 173, 50735 Köln",
-   "lat": 50.9896,
-   "lon": 6.9622,
-   "genau": false,
+   "lat": 50.9587,
+   "lon": 6.973439,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1928,9 +1930,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Riehler Straße 180, 50735 Köln",
-   "lat": 50.9896,
-   "lon": 6.9622,
-   "genau": false,
+   "lat": 50.957148,
+   "lon": 6.973548,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1943,9 +1945,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Domkloster 4, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.941303,
+   "lon": 6.958138,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1958,9 +1960,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Frankenwerft 35, 50667 Köln",
-   "lat": 50.9387,
-   "lon": 6.9547,
-   "genau": false,
+   "lat": 50.939188,
+   "lon": 6.96223,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -1973,9 +1975,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Willy-Brandt-Platz 3, 50679 Köln",
-   "lat": 50.9365,
-   "lon": 6.9781,
-   "genau": false,
+   "lat": 50.938661,
+   "lon": 6.984569,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -2010,9 +2012,9 @@
    "quelle": "https://www.stadt-koeln.de/artikel/02169/index.html",
    "stand": "2026-10",
    "adresse": "Warner-Allee 1, 46244 Bottrop",
-   "lat": 51.6061,
-   "lon": 6.9154,
-   "genau": false,
+   "lat": 51.622315,
+   "lon": 6.974916,
+   "genau": true,
    "pass": "koeln"
   },
   {
@@ -2047,9 +2049,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Kaiserswerther Straße 380, 40474 Düsseldorf",
-   "lat": 51.2696,
-   "lon": 6.748,
-   "genau": false,
+   "lat": 51.25651,
+   "lon": 6.749814,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2062,9 +2064,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Schulstraße 4, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.223832,
+   "lon": 6.771095,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2077,9 +2079,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Schulstraße 4, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.223832,
+   "lon": 6.771095,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2092,9 +2094,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Jacobistraße 2, 40211 Düsseldorf",
-   "lat": 51.2278,
-   "lon": 6.7861,
-   "genau": false,
+   "lat": 51.230935,
+   "lon": 6.787704,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2107,9 +2109,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Bilker Straße 12, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.222292,
+   "lon": 6.773036,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2122,9 +2124,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Bilker Straße 15, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.221886,
+   "lon": 6.772679,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2137,9 +2139,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Ehrenhof 4, 40479 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.235504,
+   "lon": 6.772472,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2152,9 +2154,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Ehrenhof 2, 40479 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.233209,
+   "lon": 6.77207,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2167,9 +2169,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Grabbeplatz 5, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.228636,
+   "lon": 6.77568,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2182,9 +2184,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Ständehausstraße 1, 40217 Düsseldorf",
-   "lat": 51.2157,
-   "lon": 6.7767,
-   "genau": false,
+   "lat": 51.216545,
+   "lon": 6.773972,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2197,9 +2199,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Mühlenstraße 29, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.227362,
+   "lon": 6.773813,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2212,10 +2214,11 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Burgplatz 10, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
+   "lat": 51.227028,
+   "lon": 6.77137,
    "genau": false,
-   "pass": "duesseldorf"
+   "pass": "duesseldorf",
+   "versuche": 3
   },
   {
    "id": "duesseldorf-912a00c5",
@@ -2227,9 +2230,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Berger Allee 2, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.222365,
+   "lon": 6.769898,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2242,10 +2245,11 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Jägerhofstraße 11, 40211 Düsseldorf",
-   "lat": 51.2278,
-   "lon": 6.7861,
+   "lat": 51.23073,
+   "lon": 6.786243,
    "genau": false,
-   "pass": "duesseldorf"
+   "pass": "duesseldorf",
+   "versuche": 3
   },
   {
    "id": "duesseldorf-d77e41fb",
@@ -2257,9 +2261,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Mannesmannufer 1b, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.21982,
+   "lon": 6.766711,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2272,9 +2276,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Grabbeplatz 4, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.227542,
+   "lon": 6.77578,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2287,9 +2291,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Heinrich-Heine-Allee 24, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.226653,
+   "lon": 6.777307,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2302,9 +2306,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Gustaf-Gründgens-Platz 1, 40211 Düsseldorf",
-   "lat": 51.2278,
-   "lon": 6.7861,
-   "genau": false,
+   "lat": 51.22819,
+   "lon": 6.78349,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2317,9 +2321,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Ehrenhof 1, 40479 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.232164,
+   "lon": 6.772543,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2332,9 +2336,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Konrad-Adenauer-Platz 1, 40210 Düsseldorf",
-   "lat": 51.2216,
-   "lon": 6.7897,
-   "genau": false,
+   "lat": 51.222299,
+   "lon": 6.793338,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2347,9 +2351,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Fichtenstraße 40, 40233 Düsseldorf",
-   "lat": 51.2214,
-   "lon": 6.8116,
-   "genau": false,
+   "lat": 51.216835,
+   "lon": 6.810651,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2362,9 +2366,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Himmelgeister Straße 107g, 40225 Düsseldorf",
-   "lat": 51.2055,
-   "lon": 6.7885,
-   "genau": false,
+   "lat": 51.198455,
+   "lon": 6.780822,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2377,9 +2381,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Benrather Schlossallee 100, 40597 Düsseldorf",
-   "lat": 51.1659,
-   "lon": 6.8773,
-   "genau": false,
+   "lat": 51.162024,
+   "lon": 6.868805,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2392,9 +2396,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Brehmstraße 27, 40239 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.241859,
+   "lon": 6.802718,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2407,9 +2411,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Kappeler Straße 107, 40597 Düsseldorf",
-   "lat": 51.1659,
-   "lon": 6.8773,
-   "genau": false,
+   "lat": 51.168801,
+   "lon": 6.858999,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2422,9 +2426,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Am Staad 11, 40474 Düsseldorf",
-   "lat": 51.2696,
-   "lon": 6.748,
-   "genau": false,
+   "lat": 51.262023,
+   "lon": 6.728715,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2437,9 +2441,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Wilhelm-Unger-Straße 7, 40472 Düsseldorf",
-   "lat": 51.2686,
-   "lon": 6.81,
-   "genau": false,
+   "lat": 51.262667,
+   "lon": 6.826642,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2455,7 +2459,8 @@
    "lat": 51.2167,
    "lon": 6.7667,
    "genau": false,
-   "pass": "duesseldorf"
+   "pass": "duesseldorf",
+   "versuche": 1
   },
   {
    "id": "duesseldorf-d3d02464",
@@ -2470,7 +2475,8 @@
    "lat": 51.2167,
    "lon": 6.7667,
    "genau": false,
-   "pass": "duesseldorf"
+   "pass": "duesseldorf",
+   "versuche": 1
   },
   {
    "id": "duesseldorf-9be7d48d",
@@ -2493,9 +2499,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Konrad-Adenauer-Platz 1, 40210 Düsseldorf",
-   "lat": 51.2216,
-   "lon": 6.7897,
-   "genau": false,
+   "lat": 51.222299,
+   "lon": 6.793338,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2519,9 +2525,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Prinz-Georg-Straße 80, 40479 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.236097,
+   "lon": 6.788323,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2534,9 +2540,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Gerresheimer Straße 90, 40233 Düsseldorf",
-   "lat": 51.2214,
-   "lon": 6.8116,
-   "genau": false,
+   "lat": 51.226341,
+   "lon": 6.800486,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2549,9 +2555,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Harffstraße 40, 40591 Düsseldorf",
-   "lat": 51.1953,
-   "lon": 6.8324,
-   "genau": false,
+   "lat": 51.197184,
+   "lon": 6.817661,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2564,9 +2570,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Gumbertstraße 83, 40229 Düsseldorf",
-   "lat": 51.1984,
-   "lon": 6.8415,
-   "genau": false,
+   "lat": 51.203229,
+   "lon": 6.83596,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2579,9 +2585,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Fichtenstraße 42, 40233 Düsseldorf",
-   "lat": 51.2214,
-   "lon": 6.8116,
-   "genau": false,
+   "lat": 51.21679,
+   "lon": 6.81171,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2597,7 +2603,8 @@
    "lat": 51.2167,
    "lon": 6.7667,
    "genau": false,
-   "pass": "duesseldorf"
+   "pass": "duesseldorf",
+   "versuche": 1
   },
   {
    "id": "duesseldorf-6e5bcf46",
@@ -2609,9 +2616,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Benderstraße 38, 40625 Düsseldorf",
-   "lat": 51.2322,
-   "lon": 6.8567,
-   "genau": false,
+   "lat": 51.237082,
+   "lon": 6.855855,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2624,9 +2631,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Bonner Straße 1, 40589 Düsseldorf",
-   "lat": 51.1668,
-   "lon": 6.8253,
-   "genau": false,
+   "lat": 51.175969,
+   "lon": 6.832669,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2639,9 +2646,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Westfalenstraße 40, 40472 Düsseldorf",
-   "lat": 51.2686,
-   "lon": 6.81,
-   "genau": false,
+   "lat": 51.262913,
+   "lon": 6.814626,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2654,9 +2661,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Kölner Landstraße 404, 40589 Düsseldorf",
-   "lat": 51.1668,
-   "lon": 6.8253,
-   "genau": false,
+   "lat": 51.177161,
+   "lon": 6.830986,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2669,9 +2676,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Ludenberger Straße 14, 40699 Erkrath",
-   "lat": 51.2223,
-   "lon": 6.9083,
-   "genau": false,
+   "lat": 51.221169,
+   "lon": 6.899412,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2684,9 +2691,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Brunnenstraße 30, 40223 Düsseldorf",
-   "lat": 51.1998,
-   "lon": 6.7727,
-   "genau": false,
+   "lat": 51.206656,
+   "lon": 6.778689,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2699,9 +2706,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Rheinstraße 3, 40213 Düsseldorf",
-   "lat": 51.2249,
-   "lon": 6.7743,
-   "genau": false,
+   "lat": 51.224845,
+   "lon": 6.771636,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2714,9 +2721,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Oststraße 47, 40211 Düsseldorf",
-   "lat": 51.2278,
-   "lon": 6.7861,
-   "genau": false,
+   "lat": 51.225501,
+   "lon": 6.788211,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2729,9 +2736,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Bagelstraße 96, 40479 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
+   "lat": 51.234081,
+   "lon": 6.790193,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2766,9 +2773,9 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Harffstraße 40, 40591 Düsseldorf",
-   "lat": 51.1953,
-   "lon": 6.8324,
-   "genau": false,
+   "lat": 51.197184,
+   "lon": 6.817661,
+   "genau": true,
    "pass": "duesseldorf"
   },
   {
@@ -2781,9 +2788,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Sentruper Straße 315, 48161 Münster",
-   "lat": 51.9471,
-   "lon": 7.5446,
-   "genau": false,
+   "lat": 51.947925,
+   "lon": 7.586826,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2796,9 +2803,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Picassoplatz 1, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.960215,
+   "lon": 7.626378,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2811,9 +2818,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Theo-Breider-Weg 1, 48149 Münster",
-   "lat": 51.9716,
-   "lon": 7.6068,
-   "genau": false,
+   "lat": 51.950054,
+   "lon": 7.599142,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2826,9 +2833,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Prinzipalmarkt 10, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.961584,
+   "lon": 7.628176,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2841,9 +2848,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Neubrückenstraße 63, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.964816,
+   "lon": 7.629392,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2856,9 +2863,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Gartenstraße 123, 48147 Münster",
-   "lat": 51.9858,
-   "lon": 7.648,
-   "genau": false,
+   "lat": 51.973301,
+   "lon": 7.636108,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2871,9 +2878,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Körnerstraße 3, 48151 Münster",
-   "lat": 51.951,
-   "lon": 7.6181,
-   "genau": false,
+   "lat": 51.954733,
+   "lon": 7.616553,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2886,9 +2893,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Warendorfer Straße 45, 48145 Münster",
-   "lat": 51.9667,
-   "lon": 7.6333,
-   "genau": false,
+   "lat": 51.962033,
+   "lon": 7.64281,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2901,9 +2908,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Albersloher Weg 14, 48155 Münster",
-   "lat": 51.9597,
-   "lon": 7.6349,
-   "genau": false,
+   "lat": 51.95032,
+   "lon": 7.636548,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2916,9 +2923,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Melchersstraße 81, 48149 Münster",
-   "lat": 51.9716,
-   "lon": 7.6068,
-   "genau": false,
+   "lat": 51.971182,
+   "lon": 7.614099,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2931,9 +2938,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Idenbrockplatz 8, 48159 Münster",
-   "lat": 51.9915,
-   "lon": 7.6124,
-   "genau": false,
+   "lat": 51.995553,
+   "lon": 7.60388,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2946,9 +2953,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Alter Steinweg 11, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.962928,
+   "lon": 7.631154,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2961,9 +2968,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Aegidiistraße 70, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.960241,
+   "lon": 7.623538,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2976,9 +2983,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Himmelreichallee 50, 48149 Münster",
-   "lat": 51.9716,
-   "lon": 7.6068,
-   "genau": false,
+   "lat": 51.960302,
+   "lon": 7.611871,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -2991,9 +2998,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Bennostraße 5, 48155 Münster",
-   "lat": 51.9597,
-   "lon": 7.6349,
-   "genau": false,
+   "lat": 51.953598,
+   "lon": 7.653018,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -3006,9 +3013,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Fiffi-Gerritzen-Weg 1, 48153 Münster",
-   "lat": 51.9268,
-   "lon": 7.6313,
-   "genau": false,
+   "lat": 51.931048,
+   "lon": 7.625438,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -3054,9 +3061,9 @@
    "quelle": "https://www.stadt-muenster.de/sozialamt/muenster-pass/verguenstigungen",
    "stand": "2026-12",
    "adresse": "Berliner Platz 22, 48143 Münster",
-   "lat": 51.9597,
-   "lon": 7.6314,
-   "genau": false,
+   "lat": 51.956427,
+   "lon": 7.633079,
+   "genau": true,
    "pass": "muenster"
   },
   {
@@ -3069,9 +3076,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Marktplatz 9, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.397105,
+   "lon": 9.994732,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3084,9 +3091,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Salzstadelgasse 10, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.400971,
+   "lon": 9.990032,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3099,9 +3106,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Schillerstraße 1, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.392379,
+   "lon": 9.985215,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3114,9 +3121,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Hans-und-Sophie-Scholl-Platz 1, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.397461,
+   "lon": 9.993962,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3129,9 +3136,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Kornhausgasse 3, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.399797,
+   "lon": 9.995735,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3144,9 +3151,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Friedrichsau 40, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.410209,
+   "lon": 10.011982,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3159,9 +3166,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Moltkestraße 30, 89077 Ulm",
-   "lat": 48.3981,
-   "lon": 9.97,
-   "genau": false,
+   "lat": 48.391905,
+   "lon": 9.96664,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3174,9 +3181,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Wiblinger Straße 55, 89231 Neu-Ulm",
-   "lat": 48.4,
-   "lon": 10.0167,
-   "genau": false,
+   "lat": 48.385855,
+   "lon": 9.985537,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3189,9 +3196,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Herbert-von-Karajan-Platz 1, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.401502,
+   "lon": 9.986423,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3204,9 +3211,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Hermann-Köhl-Straße 1, 89231 Neu-Ulm",
-   "lat": 48.4,
-   "lon": 10.0167,
-   "genau": false,
+   "lat": 48.394321,
+   "lon": 9.99748,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3219,9 +3226,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Münsterplatz 1, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.398661,
+   "lon": 9.993083,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3234,9 +3241,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Blaubeurer Straße 100, 89077 Ulm",
-   "lat": 48.3981,
-   "lon": 9.97,
-   "genau": false,
+   "lat": 48.400509,
+   "lon": 9.962973,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3249,9 +3256,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Münsterplatz 50, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.398005,
+   "lon": 9.990702,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3264,9 +3271,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Vestgasse 1, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.396722,
+   "lon": 9.992631,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3279,9 +3286,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Kornhausplatz 5, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.400061,
+   "lon": 9.994535,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3294,9 +3301,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Sattlergasse 6, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.396882,
+   "lon": 9.991575,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3309,9 +3316,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Marktplatz 19, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.396251,
+   "lon": 9.993576,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3324,9 +3331,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Moltkestraße 10, 89077 Ulm",
-   "lat": 48.3981,
-   "lon": 9.97,
-   "genau": false,
+   "lat": 48.393321,
+   "lon": 9.966108,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3339,9 +3346,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Schaffnerstraße 17, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.403539,
+   "lon": 9.994265,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3354,9 +3361,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Schaffnerstraße 17, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.403539,
+   "lon": 9.994265,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3369,9 +3376,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Frauenstraße 28, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.399343,
+   "lon": 9.996842,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3384,9 +3391,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Pfullendorfer Straße 3, 89079 Ulm",
-   "lat": 48.3568,
-   "lon": 9.9601,
-   "genau": false,
+   "lat": 48.351085,
+   "lon": 9.973604,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3399,9 +3406,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Karlstraße 90, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.40636,
+   "lon": 9.996989,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3414,9 +3421,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Olgastraße 83, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.401459,
+   "lon": 9.988383,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3429,9 +3436,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Unterer Kuhberg 30, 89077 Ulm",
-   "lat": 48.3981,
-   "lon": 9.97,
-   "genau": false,
+   "lat": 48.382185,
+   "lon": 9.968089,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3447,7 +3454,8 @@
    "lat": 48.4459,
    "lon": 9.989,
    "genau": false,
-   "pass": "ulm"
+   "pass": "ulm",
+   "versuche": 1
   },
   {
    "id": "ulm-c033c0f6",
@@ -3459,9 +3467,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Frauengraben 2, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.401238,
+   "lon": 9.991511,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3474,9 +3482,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Radgasse 8, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.399893,
+   "lon": 9.997657,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3489,9 +3497,9 @@
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
    "adresse": "Neue Straße 79, 89073 Ulm",
-   "lat": 48.4015,
-   "lon": 9.9927,
-   "genau": false,
+   "lat": 48.397615,
+   "lon": 9.992967,
+   "genau": true,
    "pass": "ulm"
   },
   {
@@ -3504,9 +3512,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Bernhard-Grzimek-Allee 1, 60316 Frankfurt am Main",
-   "lat": 50.1209,
-   "lon": 8.6966,
-   "genau": false,
+   "lat": 50.115642,
+   "lon": 8.70196,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3519,9 +3527,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Siesmayerstraße 61, 60323 Frankfurt am Main",
-   "lat": 50.1219,
-   "lon": 8.6655,
-   "genau": false,
+   "lat": 50.122778,
+   "lon": 8.658136,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3534,9 +3542,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Hasengasse 4, 60311 Frankfurt am Main",
-   "lat": 50.1112,
-   "lon": 8.6831,
-   "genau": false,
+   "lat": 50.112992,
+   "lon": 8.684368,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3549,9 +3557,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Walter-Möller-Platz 2, 60439 Frankfurt am Main",
-   "lat": 50.1605,
-   "lon": 8.6337,
-   "genau": false,
+   "lat": 50.158411,
+   "lon": 8.632419,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3575,9 +3583,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Senckenberganlage 25, 60325 Frankfurt am Main",
-   "lat": 50.1155,
-   "lon": 8.6596,
-   "genau": false,
+   "lat": 50.117542,
+   "lon": 8.651665,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3590,9 +3598,9 @@
    "quelle": "https://der-frankfurter.de/2025/07/31/charity-thema-der-frankfurter-pass-kann-was/",
    "stand": "2025-07",
    "adresse": "Am Bornheimer Hang 4, 60386 Frankfurt am Main",
-   "lat": 50.1268,
-   "lon": 8.7554,
-   "genau": false,
+   "lat": 50.125485,
+   "lon": 8.721619,
+   "genau": true,
    "pass": "frankfurt"
   },
   {
@@ -3616,9 +3624,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Antonienstraße 8, 04229 Leipzig",
-   "lat": 51.3254,
-   "lon": 12.3341,
-   "genau": false,
+   "lat": 51.319954,
+   "lon": 12.336005,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3631,9 +3639,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Stuttgarter Allee 7, 04209 Leipzig",
-   "lat": 51.3148,
-   "lon": 12.2912,
-   "genau": false,
+   "lat": 51.315073,
+   "lon": 12.291681,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3657,9 +3665,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Kirschbergstraße 84, 04159 Leipzig",
-   "lat": 51.3717,
-   "lon": 12.3321,
-   "genau": false,
+   "lat": 51.362257,
+   "lon": 12.353395,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3672,9 +3680,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Kleiststraße 54, 04157 Leipzig",
-   "lat": 51.3775,
-   "lon": 12.3599,
-   "genau": false,
+   "lat": 51.37232,
+   "lon": 12.381341,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3687,9 +3695,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Volbedingstraße 39, 04357 Leipzig",
-   "lat": 51.3667,
-   "lon": 12.3833,
-   "genau": false,
+   "lat": 51.363032,
+   "lon": 12.411971,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3702,9 +3710,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Tarostraße 10, 04103 Leipzig",
-   "lat": 51.3405,
-   "lon": 12.3827,
-   "genau": false,
+   "lat": 51.323991,
+   "lon": 12.385784,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3717,9 +3725,9 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Kolmstraße 35, 04299 Leipzig",
-   "lat": 51.3667,
-   "lon": 12.3833,
-   "genau": false,
+   "lat": 51.31633,
+   "lon": 12.428368,
+   "genau": true,
    "pass": "leipzig"
   },
   {
@@ -3732,10 +3740,11 @@
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
    "adresse": "Hans-Driesch-Straße 52b, 04179 Leipzig",
-   "lat": 51.329,
-   "lon": 12.3115,
+   "lat": 51.348199,
+   "lon": 12.313756,
    "genau": false,
-   "pass": "leipzig"
+   "pass": "leipzig",
+   "versuche": 3
   },
   {
    "id": "nuernberg-12d503f3",
@@ -3747,9 +3756,9 @@
    "quelle": "https://tiergarten.nuernberg.de/presse/detail/news/zum-1-februar-2026-tiergarten-erhoeht-eintrittsgebuehren",
    "stand": "2026-02",
    "adresse": "Am Tiergarten 30, 90480 Nürnberg",
-   "lat": 49.4371,
-   "lon": 11.1194,
-   "genau": false,
+   "lat": 49.447428,
+   "lon": 11.144813,
+   "genau": true,
    "pass": "nuernberg"
   },
   {
@@ -3762,9 +3771,9 @@
    "quelle": "https://www.zoo-dresden.de/besuch-planen/preise/",
    "stand": "2026-10",
    "adresse": "Tiergartenstraße 1, 01219 Dresden",
-   "lat": 51.021,
-   "lon": 13.7679,
-   "genau": false,
+   "lat": 51.037,
+   "lon": 13.755069,
+   "genau": true,
    "pass": "dresden"
   },
   {
@@ -3821,9 +3830,9 @@
    "quelle": "https://www.heidelberg.de/HD/Rathaus/Heidelberg_Pass.html",
    "stand": "2026-12",
    "adresse": "Hauptstraße 97, 69117 Heidelberg",
-   "lat": 49.4095,
-   "lon": 8.6935,
-   "genau": false,
+   "lat": 49.411367,
+   "lon": 8.702896,
+   "genau": true,
    "pass": "heidelberg"
   },
   {
@@ -3836,9 +3845,9 @@
    "quelle": "https://www.heidelberg.de/HD/Rathaus/Heidelberg_Pass.html",
    "stand": "2026-12",
    "adresse": "Poststraße 15, 69115 Heidelberg",
-   "lat": 49.4062,
-   "lon": 8.6868,
-   "genau": false,
+   "lat": 49.40671,
+   "lon": 8.686504,
+   "genau": true,
    "pass": "heidelberg"
   },
   {
@@ -3851,9 +3860,9 @@
    "quelle": "https://www.heidelberg.de/HD/Rathaus/Heidelberg_Pass.html",
    "stand": "2026-12",
    "adresse": "Theaterstraße 10, 69117 Heidelberg",
-   "lat": 49.4095,
-   "lon": 8.6935,
-   "genau": false,
+   "lat": 49.410228,
+   "lon": 8.703802,
+   "genau": true,
    "pass": "heidelberg"
   },
   {
@@ -3866,9 +3875,9 @@
    "quelle": "https://www.heidelberg.de/HD/Rathaus/Heidelberg_Pass.html",
    "stand": "2026-12",
    "adresse": "Bergheimer Straße 76, 69115 Heidelberg",
-   "lat": 49.4062,
-   "lon": 8.6868,
-   "genau": false,
+   "lat": 49.408108,
+   "lon": 8.680626,
+   "genau": true,
    "pass": "heidelberg"
   },
   {
@@ -3881,9 +3890,9 @@
    "quelle": "https://www.heidelberg.de/HD/Rathaus/Heidelberg_Pass.html",
    "stand": "2026-12",
    "adresse": "Kirchstraße 2, 69115 Heidelberg",
-   "lat": 49.4062,
-   "lon": 8.6868,
-   "genau": false,
+   "lat": 49.408366,
+   "lon": 8.678581,
+   "genau": true,
    "pass": "heidelberg"
   },
   {
@@ -3929,9 +3938,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Zooallee 1, 39124 Magdeburg",
-   "lat": 52.1638,
-   "lon": 11.6333,
-   "genau": false,
+   "lat": 52.167552,
+   "lon": 11.641472,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -3944,9 +3953,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Tessenowstraße 7, 39114 Magdeburg",
-   "lat": 52.1333,
-   "lon": 11.6167,
-   "genau": false,
+   "lat": 52.134427,
+   "lon": 11.66903,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -3959,10 +3968,11 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Schönebecker Straße 129b, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
+   "lat": 52.101071,
+   "lon": 11.645784,
    "genau": false,
-   "pass": "magdeburg"
+   "pass": "magdeburg",
+   "versuche": 3
   },
   {
    "id": "magdeburg-7dad9ded",
@@ -3974,9 +3984,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Otto-von-Guericke-Straße 68, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.125223,
+   "lon": 11.630008,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -3989,9 +3999,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Regierungsstraße 4, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.127344,
+   "lon": 11.636901,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4004,9 +4014,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Dodendorfer Straße 65, 39112 Magdeburg",
-   "lat": 52.1104,
-   "lon": 11.6011,
-   "genau": false,
+   "lat": 52.103768,
+   "lon": 11.625808,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4019,9 +4029,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Universitätsplatz 9, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.137213,
+   "lon": 11.638485,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4034,9 +4044,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Warschauer Straße 25, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.110464,
+   "lon": 11.633301,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4049,9 +4059,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Moritzplatz 1, 39124 Magdeburg",
-   "lat": 52.1638,
-   "lon": 11.6333,
-   "genau": false,
+   "lat": 52.155908,
+   "lon": 11.632487,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4064,9 +4074,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Hohepfortewall 1, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.137489,
+   "lon": 11.645759,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4079,9 +4089,9 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Breiter Weg 109, 39104 Magdeburg",
-   "lat": 52.1243,
-   "lon": 11.6322,
-   "genau": false,
+   "lat": 52.136887,
+   "lon": 11.638569,
+   "genau": true,
    "pass": "magdeburg"
   },
   {
@@ -4116,9 +4126,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Ravensberger Park 2, 33607 Bielefeld",
-   "lat": 52.0284,
-   "lon": 8.5759,
-   "genau": false,
+   "lat": 52.022353,
+   "lon": 8.544133,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4131,9 +4141,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Kreuzstraße 20, 33602 Bielefeld",
-   "lat": 52.0245,
-   "lon": 8.5326,
-   "genau": false,
+   "lat": 52.017074,
+   "lon": 8.528305,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4146,9 +4156,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Ravensberger Park 3, 33607 Bielefeld",
-   "lat": 52.0284,
-   "lon": 8.5759,
-   "genau": false,
+   "lat": 52.022467,
+   "lon": 8.545716,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4161,9 +4171,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Niederwall 27, 33602 Bielefeld",
-   "lat": 52.0245,
-   "lon": 8.5326,
-   "genau": false,
+   "lat": 52.020758,
+   "lon": 8.535269,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4176,9 +4186,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Neumarkt 1, 33602 Bielefeld",
-   "lat": 52.0245,
-   "lon": 8.5326,
-   "genau": false,
+   "lat": 52.026715,
+   "lon": 8.53709,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4191,9 +4201,9 @@
    "quelle": "https://www.bielefeld.de/sites/default/files/datei/2026/Nachteilsausgleiche-und-Verguenstigungen-fuer-Betreute-260622.pdf",
    "stand": "2026-06",
    "adresse": "Werner-Bock-Straße 17, 33602 Bielefeld",
-   "lat": 52.0245,
-   "lon": 8.5326,
-   "genau": false,
+   "lat": 52.025224,
+   "lon": 8.541543,
+   "genau": true,
    "pass": "bielefeld"
   },
   {
@@ -4239,9 +4249,9 @@
    "quelle": "https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6002451",
    "stand": "2026-12",
    "adresse": "Ettlinger Straße 6, 76137 Karlsruhe",
-   "lat": 49.0019,
-   "lon": 8.4287,
-   "genau": false,
+   "lat": 48.998965,
+   "lon": 8.40318,
+   "genau": true,
    "pass": "karlsruhe"
   },
   {
@@ -4309,9 +4319,9 @@
    "quelle": "https://bunnsackerweg.schule.bremen.de/sixcms/media.php/13/Bremen%20Pass%20INNEN%20Stand%20Juli%202023.pdf",
    "stand": "2023-07",
    "adresse": "Am Wall 201, 28195 Bremen",
-   "lat": 53.0889,
-   "lon": 8.7906,
-   "genau": false,
+   "lat": 53.073797,
+   "lon": 8.812404,
+   "genau": true,
    "pass": "bremen"
   },
   {
