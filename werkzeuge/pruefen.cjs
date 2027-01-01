@@ -27,7 +27,10 @@ let ok = 0, schlecht = 0; const soll = (n, b, x) => { b ? ok++ : schlecht++; if 
   soll('ohne Auswahl gesperrt', await p.locator('#start .unten button').isDisabled());
   await p.fill('#start input', 'hannover'); soll('Suche', await p.locator('.auswahl button').count() === 1); await p.click('.auswahl button'); await bild(p, '2-gesucht'); await p.fill('#start input', ''); soll('Wahl bleibt', await p.locator('.auswahl [aria-pressed=true]').count() === 1);
   await p.click('#start .unten button'); await p.waitForTimeout(900); await bild(p, '4-karte');
-  soll('Start weg', await p.locator('#start').isHidden()); soll('Nadeln', await p.locator('.nadel,.haufen').count() > 3); soll('34 Angebote', (await p.textContent('#gebiet')).includes('34'));
+  soll('Start weg', await p.locator('#start').isHidden()); soll('Nadeln', await p.locator('.nadel,.haufen').count() > 3);
+  // Erwartete Zahl aus den Daten, abgelaufene Angebote zählen wie in der App nicht mit
+  const heute = await p.evaluate(() => jetzt()), zahl = JSON.parse(fs.readFileSync(path.join(DATEN, 'angebote.json'))).angebote.filter(o => o.pass === 'hannover' && !(o.bis && o.bis < heute)).length, gezeigt = await p.textContent('#gebiet > :last-child > span');
+  soll('Zahl der Angebote', zahl > 0 && parseInt(gezeigt) === zahl, { zahl, gezeigt });
   soll('kein Melde-Schalter im Browser', await p.evaluate(() => { mehr(); return !document.querySelector('#schalter'); }));
   // Beim Reinzoomen muss jede eigene Adresse einzeln stehen
   soll('trennt sich', await p.evaluate(() => { const a = alle().filter(o => o.genau).map(stelle), da = new Set(a.map(s => s.lat + ',' + s.lon)); if (!a.length) return true; return [...da].every(k => { const [x, y] = k.split(',').map(Number), nah = a.filter(s => km(s, { lat: x, lon: y }) < .03).length; karte.setView([x, y], 19, { animate: false }); return [...document.querySelectorAll('.haufen')].every(e => Number(e.textContent) <= nah); }); }));
