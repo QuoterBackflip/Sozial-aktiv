@@ -1,8 +1,10 @@
 # Datenschutz bei Sozial aktiv
 
-Entwurf, keine Rechtsberatung. Vor der Veröffentlichung Name und Anschrift eintragen und prüfen lassen.
-
-**Verantwortlich:** [Name und Anschrift eintragen], tibetania5@gmail.com
+**Verantwortlich:**
+Waldemar Scheiermann (QuoterBackflip)  
+Westermannweg 6  
+30419 Hannover, Deutschland  
+E-Mail: tibetania5@gmail.com
 
 ## Was auf deinem Handy bleibt
 Welche Pässe du gewählt hast, sagt etwas über deine Lebenslage aus. Deshalb speichert die App deine Auswahl nur auf deinem Handy und nicht in einem Konto. Auch dein Standort bleibt auf dem Handy. Er wird nur abgefragt, wenn du auf den Standort-Knopf tippst.
@@ -23,5 +25,7 @@ Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Übertr
 ---
 
 # Privacy at Sozial aktiv
+
+**Controller:** Waldemar Scheiermann (QuoterBackflip), Westermannweg 6, 30419 Hannover, Germany, tibetania5@gmail.com
 
 Your chosen passes and your location stay on your phone. OpenStreetMap (map), GitHub (list of offers), Google Firebase (organisers’ offers and reports, including the cities of your passes) and your phone’s address service receive technical data such as your IP address when the app contacts them. Google Play handles voluntary payments. Organisers’ accounts store the email address, an encrypted password and the offers entered. You can delete your account under “More” or by email to tibetania5@gmail.com. You have the right to access, rectification, erasure, restriction, portability and objection, and you can complain to a data protection authority.
