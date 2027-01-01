@@ -19,6 +19,9 @@ Web-App (PWA), die auf einer Karte zeigt, was man mit einem Sozialpass günstige
 ## Genaue Stellen
 „Adressen bestimmen“ läuft bei jeder Änderung an `daten/angebote.json` und trägt die genaue Stelle jeder Adresse ein (OpenStreetMap). `bericht.md` nennt Adressen, die nicht gefunden wurden.
 
+## Geprüfte Angebote
+In `daten/angebote.json` steht bei geprüften Angeboten das Datum in `geprueft`. `unklar` heißt: nur in einer alten Liste belegt, der Grund steht in `notiz`. Die App zeigt dann einen Hinweis, und der Sammler lässt `stand` unverändert. `anbieter` heißt: die Quelle ist die Webseite des Anbieters. Der Sammler liest nur die Seiten unter `quellen` eines Passes und ändert Angebote mit anderer Quelle nicht. Solche Angebote müssen von Hand geprüft werden.
+
 ## Prüfen
 `node werkzeuge/pruefen.cjs <Bilderordner>` klickt die Oberfläche durch, `node werkzeuge/sammeln.mjs --test` prüft den Sammler.
 
