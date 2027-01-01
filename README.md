@@ -12,7 +12,7 @@ Web-App (PWA), die auf einer Karte zeigt, was man mit einem Sozialpass günstige
 | `werkzeuge` | Sammler, Tests und Test-Bau |
 
 ## Einrichten
-1. **Web-App:** Repo auf öffentlich stellen, dann unter Settings → Pages als Quelle „GitHub Actions“ wählen und unter Actions „Web-App veröffentlichen“ starten.
+1. **Web-App:** Dieses Repo bleibt privat. `node werkzeuge/web-bauen.mjs <Ordner>` baut die fertige App samt Datenschutzseite, veröffentlicht wird sie im Repo `sozial-aktiv-app`. Dort: auf öffentlich stellen, dann unter Settings → Pages den Branch `main` wählen. Damit „Web-App veröffentlichen“ neue Stände von selbst überträgt, hier unter Settings → Secrets → Actions ein Geheimnis `WEB_SCHLUESSEL` anlegen: ein Zugangsschlüssel (fine-grained token) nur für `sozial-aktiv-app` mit „Contents: Read and write“.
 2. **Firebase:** neues Projekt, unter Authentication „E-Mail/Passwort“ und „Anonym“ einschalten, Firestore anlegen, den Inhalt von `firestore.rules` unter „Regeln“ einfügen. Projekt-ID und Web-API-Schlüssel in `einstellungen.js` eintragen.
 3. **Play Store (nur falls später doch):** Gradle-Dateien und Bau-Ablauf aus einem anderen Android-Projekt übernehmen. Release-Schlüssel mit dem Alias `sozialaktiv` als GitHub-Geheimnis `SIGNIERUNG` im Format `passwort|schlüssel in base64`. Für freiwillige Beträge die Einmalprodukte `support_small`, `support_medium` und `support_large` anlegen.
 
