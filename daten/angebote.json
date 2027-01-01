@@ -877,11 +877,10 @@
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
    "adresse": "Max-Mannheimer-Platz 1, 80333 München",
-   "lat": 48.145425,
-   "lon": 11.567437,
-   "genau": false,
-   "pass": "muenchen",
-   "versuche": 3
+   "lat": 48.14537,
+   "lon": 11.567716,
+   "genau": true,
+   "pass": "muenchen"
   },
   {
    "id": "muenchen-3efd61f8",
@@ -1417,12 +1416,11 @@
    "web": "https://www.allianz-arena.com",
    "quelle": "https://stadt.muenchen.de/dam//Home/Stadtverwaltung/Sozialreferat/sozialamt/Broschuere_Muenchen_Pass_alle_Sprachen/broschuere-muenchen-pass-deutsch.pdf",
    "stand": "2026-06",
-   "adresse": "Werner-Heisenberg-Allee 25, 80939 München",
-   "lat": 48.214213,
-   "lon": 11.624347,
-   "genau": false,
-   "pass": "muenchen",
-   "versuche": 3
+   "adresse": "Franz-Beckenbauer-Platz 5, 80939 München",
+   "lat": 48.218792,
+   "lon": 11.623628,
+   "genau": true,
+   "pass": "muenchen"
   },
   {
    "id": "muenchen-a715dc8a",
@@ -2213,12 +2211,11 @@
    "web": "https://www.schifffahrtmuseum.de",
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
-   "adresse": "Burgplatz 10, 40213 Düsseldorf",
-   "lat": 51.227028,
-   "lon": 6.77137,
-   "genau": false,
-   "pass": "duesseldorf",
-   "versuche": 3
+   "adresse": "Burgplatz 30, 40213 Düsseldorf",
+   "lat": 51.227348,
+   "lon": 6.771093,
+   "genau": true,
+   "pass": "duesseldorf"
   },
   {
    "id": "duesseldorf-912a00c5",
@@ -2244,12 +2241,11 @@
    "web": "https://theater-museum.de",
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
-   "adresse": "Jägerhofstraße 11, 40211 Düsseldorf",
-   "lat": 51.23073,
-   "lon": 6.786243,
-   "genau": false,
-   "pass": "duesseldorf",
-   "versuche": 3
+   "adresse": "Jägerhofstraße 1, 40479 Düsseldorf",
+   "lat": 51.23007,
+   "lon": 6.781303,
+   "genau": true,
+   "pass": "duesseldorf"
   },
   {
    "id": "duesseldorf-d77e41fb",
@@ -2456,11 +2452,10 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Kleiner Torfbruch 31, 40627 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
-   "pass": "duesseldorf",
-   "versuche": 1
+   "lat": 51.198956,
+   "lon": 6.88577,
+   "genau": true,
+   "pass": "duesseldorf"
   },
   {
    "id": "duesseldorf-d3d02464",
@@ -2472,11 +2467,10 @@
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
    "adresse": "Kreuzbergstraße 33, 40489 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
-   "pass": "duesseldorf",
-   "versuche": 1
+   "lat": 51.302128,
+   "lon": 6.744003,
+   "genau": true,
+   "pass": "duesseldorf"
   },
   {
    "id": "duesseldorf-9be7d48d",
@@ -2599,12 +2593,11 @@
    "web": "https://www.fairhaus-duesseldorf.de",
    "quelle": "https://www.duesseldorf.de/duesselpass/verguenstigungskatalog",
    "stand": "2026-12",
-   "adresse": "Kurt-Schumacher-Straße 3, 40595 Düsseldorf",
-   "lat": 51.2167,
-   "lon": 6.7667,
-   "genau": false,
-   "pass": "duesseldorf",
-   "versuche": 1
+   "adresse": "Kurt-Schumacher-Straße 2, 40595 Düsseldorf",
+   "lat": 51.14286,
+   "lon": 6.895387,
+   "genau": true,
+   "pass": "duesseldorf"
   },
   {
    "id": "duesseldorf-6e5bcf46",
@@ -3450,12 +3443,11 @@
    "web": "https://www.tsg-soeflingen.de",
    "quelle": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/so/downloads/soziale-verguenstigungen/partner_der_lobbycard_und_kinderbonuscard_ab_05_2024.pdf",
    "stand": "2024-05",
-   "adresse": "Harthauser Straße 99, 89081 Ulm Jungingen",
-   "lat": 48.4459,
-   "lon": 9.989,
-   "genau": false,
-   "pass": "ulm",
-   "versuche": 1
+   "adresse": "Harthauser Straße 99, 89081 Ulm",
+   "lat": 48.39766,
+   "lon": 9.944829,
+   "genau": true,
+   "pass": "ulm"
   },
   {
    "id": "ulm-c033c0f6",
@@ -3739,12 +3731,11 @@
    "web": "https://www.l.de/sportbaeder",
    "quelle": "https://www.l.de/sportbaeder/preisuebersicht/",
    "stand": "2026-12",
-   "adresse": "Hans-Driesch-Straße 52b, 04179 Leipzig",
-   "lat": 51.348199,
-   "lon": 12.313756,
-   "genau": false,
-   "pass": "leipzig",
-   "versuche": 3
+   "adresse": "Hans-Driesch-Straße 52a, 04179 Leipzig",
+   "lat": 51.346522,
+   "lon": 12.311953,
+   "genau": true,
+   "pass": "leipzig"
   },
   {
    "id": "nuernberg-12d503f3",
@@ -3968,11 +3959,10 @@
    "quelle": "https://www.magdeburg.de/PDF/Informationsblatt_Stadtpass_OCC.PDF?ObjSvrID=37&ObjID=44987&ObjLa=1&Ext=PDF&WTR=1&_ts=1787124608",
    "stand": "2026-12",
    "adresse": "Schönebecker Straße 129b, 39104 Magdeburg",
-   "lat": 52.101071,
-   "lon": 11.645784,
-   "genau": false,
-   "pass": "magdeburg",
-   "versuche": 3
+   "lat": 52.114178,
+   "lon": 11.631507,
+   "genau": true,
+   "pass": "magdeburg"
   },
   {
    "id": "magdeburg-7dad9ded",

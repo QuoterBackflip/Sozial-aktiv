@@ -104,7 +104,7 @@ Rio Filmpalast | E | Rosenheimer Straße 46 | 81669 | www.riopalast.de
 Theatiner Filmtheater | günstiger=Ermäßigt, gilt nicht für die Hauptvorstellung//Reduced, not valid for the main screening | Theatinerstraße 32 | 80333 | www.theatiner-film.de
 Tierpark Hellabrunn | E | Tierparkstraße 30 | 81543 | www.hellabrunn.de
 Botanischer Garten | E | Menzinger Straße 65 | 80638 | www.botmuc.de
-Allianz Arena Tour | günstiger=Ermäßigter Eintritt, Karten direkt vor Ort//Reduced entry, tickets on site | Werner-Heisenberg-Allee 25 | 80939 | www.allianz-arena.com
+Allianz Arena Tour | günstiger=Ermäßigter Eintritt, Karten direkt vor Ort//Reduced entry, tickets on site | Franz-Beckenbauer-Platz 5 | 80939 | www.allianz-arena.com
 Auffahrt Rathausturm | günstiger=Ermäßigte Karten in der Touristinformation im Rathaus//Reduced tickets at the tourist office in the town hall | Marienplatz 8 | 80331 | www.muenchen.travel
 Südturm der Frauenkirche | E | Frauenplatz 1 | 80331 | www.muenchner-dom.de
 Turm Alter Peter | E | Rindermarkt 1 | 80331 | www.alterpeter.de
@@ -167,9 +167,9 @@ NRW-Forum | F | Ehrenhof 2 | 40479 | www.nrw-forum.de
 Kunstsammlung K20 | F | Grabbeplatz 5 | 40213 | www.kunstsammlung.de
 Kunstsammlung K21 | F | Ständehausstraße 1 | 40217 | www.kunstsammlung.de
 Mahn- und Gedenkstätte | F | Mühlenstraße 29 | 40213 | www.ns-gedenkstaetten.de/nrw
-SchifffahrtMuseum | frei=Eintritt frei, sonntags kostenlose Führungen//Free entry, free guided tours on Sundays | Burgplatz 10 | 40213 | www.schifffahrtmuseum.de
+SchifffahrtMuseum | frei=Eintritt frei, sonntags kostenlose Führungen//Free entry, free guided tours on Sundays | Burgplatz 30 | 40213 | www.schifffahrtmuseum.de
 Stadtmuseum | F | Berger Allee 2 | 40213 | www.duesseldorf.de/stadtmuseum
-Theatermuseum | F | Jägerhofstraße 11 | 40211 | theater-museum.de
+Theatermuseum | F | Jägerhofstraße 1 | 40479 | theater-museum.de
 KIT, Kunst im Tunnel | 3 €=3 € statt 4 €//€3 instead of €4 | Mannesmannufer 1b | 40213 | www.kunst-im-tunnel.de
 Kunsthalle Düsseldorf | 3 €=3 € statt 6 €//€3 instead of €6 | Grabbeplatz 4 | 40213 | www.kunsthalle-duesseldorf.de
 Deutsche Oper am Rhein | 50 %=50 % auf reguläre Vorstellungen//50% off regular performances | Heinrich-Heine-Allee 24 | 40213 | www.operamrhein.de
@@ -193,7 +193,7 @@ ASG-Bildungsforum | 25 %=25 % auf Kurse//25% off courses | Gerresheimer Straße 
 Caritas Kaufhaus Wertvoll | 30 %=30 % auf gebrauchte Kleidung und Möbel//30% off used clothes and furniture | Harffstraße 40 | 40591 | www.kaufhaus-wertvoll.de
 fairhaus Eller | {FH} | Gumbertstraße 83 | 40229 | www.fairhaus-duesseldorf.de
 fairhaus Flingern | {FH} | Fichtenstraße 42 | 40233 | www.fairhaus-duesseldorf.de
-fairhaus Garath | {FH} | Kurt-Schumacher-Straße 3 | 40595 | www.fairhaus-duesseldorf.de
+fairhaus Garath | {FH} | Kurt-Schumacher-Straße 2 | 40595 | www.fairhaus-duesseldorf.de
 fairhaus Gerresheim | {FH} | Benderstraße 38 | 40625 | www.fairhaus-duesseldorf.de
 fairhaus Holthausen | {FH} | Bonner Straße 1 | 40589 | www.fairhaus-duesseldorf.de
 fairhaus Rath | {FH} | Westfalenstraße 40 | 40472 | www.fairhaus-duesseldorf.de
@@ -280,7 +280,7 @@ Schwimmhalle Nord | {s27} | Kleiststraße 54 | 04157 | www.l.de/sportbaeder
 Schwimmhalle Nordost | {s27} | Volbedingstraße 39 | 04357 | www.l.de/sportbaeder
 Schwimmhalle Süd | {s27} | Tarostraße 10 | 04103 | www.l.de/sportbaeder
 Schwimmhalle Südost | {s27} | Kolmstraße 35 | 04299 | www.l.de/sportbaeder
-Schwimmhalle West | {s27} | Hans-Driesch-Straße 52b | 04179 | www.l.de/sportbaeder''')
+Schwimmhalle West | {s27} | Hans-Driesch-Straße 52a | 04179 | www.l.de/sportbaeder''')
 N='https://tiergarten.nuernberg.de/presse/detail/news/zum-1-februar-2026-tiergarten-erhoeht-eintrittsgebuehren'
 pas('nuernberg','Nürnberg','Nürnberg-Pass','Bayern',49.453,11.077,12,'Menschen mit geringem Einkommen in Nürnberg. Die Stadt hat dafür auch eine eigene App.','People on a low income in Nuremberg. The city also has its own app for it.','https://www.nuernberg.de',[N])
 add('nuernberg',N,'2026-02','Tiergarten Nürnberg | 8,20 €=Erwachsene 8,20 €, Kinder 4,40 €//Adults €8.20, children €4.40 | Am Tiergarten 30 | 90480 | tiergarten.nuernberg.de')
