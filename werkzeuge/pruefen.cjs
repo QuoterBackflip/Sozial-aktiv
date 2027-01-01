@@ -1,9 +1,9 @@
-// Klickt die App im Browser durch. Aufruf: node werkzeuge/pruefen.cjs <Ordner für Bilder>. Karte und Firebase sind nachgestellt.
+// Klickt die App im Browser durch. Aufruf: node werkzeuge/pruefen.cjs <Ordner für Bilder>. Karte und Firebase sind nachgestellt, die Daten kommen direkt aus daten/.
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
-const A = path.join(__dirname, '../app/src/main/assets'), aus = process.argv[2] || '/tmp', T = { js: 'text/javascript', css: 'text/css', html: 'text/html', json: 'application/json', woff2: 'font/woff2', png: 'image/png', webmanifest: 'application/manifest+json' };
+const A = path.join(__dirname, '../app/src/main/assets'), DATEN = path.join(__dirname, '../daten'), aus = process.argv[2] || '/tmp', T = { js: 'text/javascript', css: 'text/css', html: 'text/html', json: 'application/json', woff2: 'font/woff2', png: 'image/png', webmanifest: 'application/manifest+json' };
 let ok = 0, schlecht = 0; const soll = (n, b, x) => { b ? ok++ : schlecht++; if (!b) console.log('FEHLER', n, x === undefined ? '' : JSON.stringify(x)); };
 (async () => {
-  const s = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html'; const f = path.join(A, u); if (!f.startsWith(A) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } let b = fs.readFileSync(f); if (u === '/einstellungen.js' && global.mitKonto) b = String(b).replace("projekt: '', schluessel: ''", "projekt: 'test', schluessel: 'k'"); r.writeHead(200, { 'content-type': T[u.split('.').pop()] || 'text/plain' }); r.end(b); }).listen(0);
+  const s = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html'; const [wurzel, rest] = u.startsWith('/daten/') ? [DATEN, u.slice(6)] : [A, u], f = path.join(wurzel, rest); if (!f.startsWith(wurzel + path.sep) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } let b = fs.readFileSync(f); if (u === '/einstellungen.js' && global.mitKonto) b = String(b).replace("projekt: '', schluessel: ''", "projekt: 'test', schluessel: 'k'"); r.writeHead(200, { 'content-type': T[u.split('.').pop()] || 'text/plain' }); r.end(b); }).listen(0);
   const U = `http://localhost:${s.address().port}/`, br = await chromium.launch(), KACHEL = '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect width="256" height="256" fill="#f0ede8"/><path d="M0 90L256 60M70 0L110 256M0 200L256 220" stroke="#fff" stroke-width="9"/><path d="M150 100h60v60h-60z" fill="#dcead0"/></svg>';
   const firestore = { angebote: {}, meldungen: {}, sperren: {} }; let verifiziert = false;
   async function seite(o = {}) {
@@ -27,7 +27,10 @@ let ok = 0, schlecht = 0; const soll = (n, b, x) => { b ? ok++ : schlecht++; if 
   soll('ohne Auswahl gesperrt', await p.locator('#start .unten button').isDisabled());
   await p.fill('#start input', 'hannover'); soll('Suche', await p.locator('.auswahl button').count() === 1); await p.click('.auswahl button'); await bild(p, '2-gesucht'); await p.fill('#start input', ''); soll('Wahl bleibt', await p.locator('.auswahl [aria-pressed=true]').count() === 1);
   await p.click('#start .unten button'); await p.waitForTimeout(900); await bild(p, '4-karte');
-  soll('Start weg', await p.locator('#start').isHidden()); soll('Nadeln', await p.locator('.nadel,.haufen').count() > 3); soll('34 Angebote', (await p.textContent('#gebiet')).includes('34'));
+  soll('Start weg', await p.locator('#start').isHidden()); soll('Nadeln', await p.locator('.nadel,.haufen').count() > 3);
+  // Erwartete Zahl aus den Daten, abgelaufene Angebote zählen wie in der App nicht mit
+  const heute = await p.evaluate(() => jetzt()), zahl = JSON.parse(fs.readFileSync(path.join(DATEN, 'angebote.json'))).angebote.filter(o => o.pass === 'hannover' && !(o.bis && o.bis < heute)).length, gezeigt = await p.textContent('#gebiet > :last-child > span');
+  soll('Zahl der Angebote', zahl > 0 && parseInt(gezeigt) === zahl, { zahl, gezeigt });
   soll('kein Melde-Schalter im Browser', await p.evaluate(() => { mehr(); return !document.querySelector('#schalter'); }));
   // Beim Reinzoomen muss jede eigene Adresse einzeln stehen
   soll('trennt sich', await p.evaluate(() => { const a = alle().filter(o => o.genau).map(stelle), da = new Set(a.map(s => s.lat + ',' + s.lon)); if (!a.length) return true; return [...da].every(k => { const [x, y] = k.split(',').map(Number), nah = a.filter(s => km(s, { lat: x, lon: y }) < .03).length; karte.setView([x, y], 19, { animate: false }); return [...document.querySelectorAll('.haufen')].every(e => Number(e.textContent) <= nah); }); }));
